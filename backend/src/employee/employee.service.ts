@@ -47,7 +47,7 @@ export class EmployeeService {
       return returnNewEmployee;
     } catch (error) {
       this.logger.error('Error creating employee', error.stack);
-      throw new BadRequestException('Failed to create employee');
+      throw new BadRequestException('Failed to create data');
     }
   }
 
