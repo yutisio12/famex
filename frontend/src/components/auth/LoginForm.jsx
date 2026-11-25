@@ -20,7 +20,7 @@ const LoginForm = () => {
     if (!username || !password) {
       showNotification({
         title: 'Error',
-        message: 'Please fill in all fields',
+        message: 'Please filled up all fields',
         color: 'red',
       });
       return;
