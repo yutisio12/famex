@@ -15,7 +15,7 @@ export class PaginationQueryDto {
   @Type(() => Number)
   @IsInt()
   @Min(5)
-  @Max(100)
+  @Max(50)
   limit: number = 10;
 
   @ApiProperty({ description: 'Sort&Order', default: 'id,DESC' })
