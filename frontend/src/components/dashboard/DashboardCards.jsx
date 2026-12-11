@@ -26,7 +26,7 @@ const StatCard = ({ label, value, icon, color, trend, trendLabel }) => (
           </Text>
         )}
       </div>
-      <ThemeIcon color={color} variant="light" size="lg" radius="md">
+      <ThemeIcon color={color} variant="light" size="md" radius="md">
         {icon}
       </ThemeIcon>
     </Group>
